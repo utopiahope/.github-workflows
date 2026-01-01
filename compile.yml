@@ -1,0 +1,11 @@
+name: Compile C Code
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v2
+    - name: Compile
+      run: gcc Tong.c -o Tong
+    - name: Run
+      run: ./Tong
